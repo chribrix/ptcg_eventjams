@@ -7,6 +7,8 @@
 
 ## Production Deployment
 
+**Source branch:** Live deployments are built exclusively from `origin/main`. Merge feature branches into `main` and push first; on the server, check out `main` and fast-forward it to `origin/main` before running `deploy.sh`.
+
 ### 1. Configure Environment
 
 ```bash

@@ -6,6 +6,12 @@
 - Never persist cookies, authorization headers, access tokens, refresh tokens, passwords, or secret values in logs. Log only safe identifiers and redacted diagnostics.
 - Protected API operations validate identity server-side; client-side role state is never authorization.
 
+# Production deployment
+
+- `origin/main` is the only source branch for live deployments to `root@chrispyjams` (`/root/ptcg_eventjams`). Never build or deploy production from a feature branch, a local-only commit, or an uncommitted working tree.
+- Work happens on feature branches; merge them into `main` and push before deploying. The server checkout must be on `main` and match `origin/main` when `deploy.sh` runs.
+- After a deployment, record the deployed `main` commit and the verification result in the relevant release notes/working documents.
+
 # Architecture rework
 
 - Keep `aidocs/CHRISPYJAMS_ARCHITEKTURVORSCHLAG.md` and the linked implementation plan current as working documents. Record decisions, migrations, compatibility changes, verification results, and remaining gaps as the rework proceeds.
